@@ -1,0 +1,337 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html" />
+	<meta name="blindnet.pl" content="strona firmowa blindet" />
+    <meta charset="UTF-8">
+	
+	<title>Blindnet.pl</title>
+    <link rel="icon" type="image/png" href="favico.ico"/>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+<script src="js/jquery-1.10.2.min.js"></script>
+    <script type="text/javascript">
+<!--
+	function wysokoscmarginesow() {
+	//$('#podstrony').text(("Body:"+$('body').width()+"px"+" x "+$('body').height()+"px \n"+"document "+$(document).width()+"px"+" x "+$(document).height()+"px"+" \n Window:"+$(window).width()+"px"+" x "+$(window).height()+"px \n"));
+
+var ile=$(window).height()-$("#content").outerHeight()-30; //dwie belki i 3pix margines contentu
+if (ile>0) {
+var gora=ile/3;
+var dol=ile*2/3;
+
+$("#content").css("margin-top",gora+"px");
+$("#content").css("margin-bottom",dol+"px");
+	
+
+    
+    }
+
+//$("#stopa").css("width",$(document).width()+"px");	
+	
+	
+var ile2=$(window).width(); 
+var l10_margines=(parseInt($("#k2p").position().left)+$("#k2p").width()+14).toFixed(0); //powiedzmy ze globalna liczy start od lewej dla prawych liniii   
+if(parseInt(ile2)>900)
+{
+    var lp_dlugosc=($(window).width()-$("#k2p").position().left-$("#k2p").width()-14).toFixed(0); //dlugosc prawych linii
+    
+    var l7_2odprawej=parseInt(parseInt(lp_dlugosc)-$("#linia7_2").width());
+    $("#linia7_2").css("right",l7_2odprawej+"px");
+    $("#linia8").removeClass("odlewej");   
+    $("#linia9").removeClass("odlewej");  
+    $("#linia10").removeClass("odlewej");  
+    $("#linia7_2").css("left",""); 
+    $("#linia8").css("left",""); 
+    $("#linia9").css("left",""); 
+    
+    $("#linia10_1").css("left",""); 
+    var l10_1odprawej=parseInt(parseInt(lp_dlugosc)-$("#linia10_1").width());
+    $("#linia10_1").css("right",l10_1odprawej+"px");
+    
+}
+else {
+    var lp_dlugosc=265;
+    $("#linia7_2").addClass("odlewej");
+    $("#linia8").addClass("odlewej");
+    $("#linia9").addClass("odlewej");
+    $("#linia8").css("left","630px");
+    $("#linia9").css("left","630px");
+    $("#linia10_1").css("left","630px");
+    
+    $("#linia7_2").css("left",l10_margines+"px");
+}
+    
+    var l1_1=($("#k1l").position().top+6).toFixed(0);
+
+    var l1_start=(($("#k1l").position().left)-168).toFixed(0);
+    var l2_start=($("#k2l").position().top+6).toFixed(0);
+    var l3_start=($("#k3l").position().top+6).toFixed(0);
+    var l4_start=($("#k4l").position().top+6).toFixed(0);
+    var l5_start=($("#k5l").position().top+6).toFixed(0);
+    var l2_dlugosc=($("#k2l").position().left).toFixed(0);
+    
+    var l6_1=($("#k6l").position().top+6).toFixed(0);
+    var l6_start=($("#k6l").position().left-17-265).toFixed(0);
+    var l6_dlugosc=($("#k6l").position().left-l6_start).toFixed(0);
+    var l6_2dlugosc=$(document).height()-l6_1;
+    
+    
+    $("#linia1_1").css("height",l1_1+"px");
+    $("#linia1_1").css("left",l1_start+"px");
+    $("#linia1_1").css("margin-left","0");
+   
+   
+    $("#linia1_2").css("top",l1_1+"px");
+    $("#linia1_2").css("margin-left","0");
+    $("#linia1_2").css("left",l1_start+"px");
+    
+    $("#linia2").css("top",l2_start+"px");
+    $("#linia2").css("width",l2_dlugosc+"px");
+    $("#linia2").css("left","0");
+    $("#linia2").css("margin-left","0");
+    $("#linia3").css("top",l3_start+"px");
+    $("#linia3").css("width",l2_dlugosc+"px");
+    $("#linia3").css("left","0");
+    $("#linia3").css("margin-left","0");
+    $("#linia4").css("top",l4_start+"px");
+    $("#linia4").css("width",l2_dlugosc+"px");
+    $("#linia4").css("left","0");
+    $("#linia4").css("margin-left","0");
+    $("#linia5").css("top",l5_start+"px");
+    $("#linia5").css("width",l2_dlugosc+"px");
+    $("#linia5").css("left","0");
+    $("#linia5").css("margin-left","0");
+    
+    
+    $("#linia6_2").removeClass("gora");
+    $("#linia6_1").css("margin-left","0");
+    $("#linia6_2").css("margin-left","0");
+    $("#linia6_1").css("left","0");
+    $("#linia6_2").css("left","0");
+    
+    $("#linia6_2").css("height",l6_2dlugosc+"px");
+    $("#linia6_2").css("left",l6_start+"px");
+    
+   // $("#linia6_2").css("top","0");
+    $("#linia6_2").css("bottom","");
+    $("#linia6_2").css("top",l6_1+"px");
+   
+    $("#linia6_1").css("left",l6_start+"px");
+    $("#linia6_1").css("width",l6_dlugosc+"px");
+    $("#linia6_1").css("top",l6_1+"px");
+    
+    
+    
+    var l7_start=($("#k1p").position().top+6).toFixed(0);
+    var l7_1_start=($("#k1p").position().left+$("#k1p").width()+11+$("#linia7_2").width()).toFixed(0);
+    var l8_start=($("#k2p").position().top+6).toFixed(0);
+    var l9_start=($("#k3p").position().top+6).toFixed(0);
+    var l10_1_start=($("#k4p").position().top+6).toFixed(0);
+    
+    
+    $("#linia7_2").removeClass("odlewej");
+    $("#linia7_2").css("top",l7_start+"px");
+    $("#linia7_2").css("margin-left","0");
+    
+    
+    $("#linia7_1").css("height",l7_start+"px");
+    $("#linia7_1").css("left",l7_1_start+"px");
+    $("#linia7_1").css("margin-left","0");
+    
+    
+
+    $("#linia8").removeClass("odlewej");
+    $("#linia8").css("top",l8_start+"px");
+    $("#linia8").css("right","0");    
+    $("#linia8").css("width",lp_dlugosc+"px");
+    //$("#linia8").css("margin-left","0");
+    //$("#linia8").css("left",l10_margines+"px");
+    
+    $("#linia9").removeClass("odlewej");
+    $("#linia9").css("top",l9_start+"px");
+    $("#linia9").css("width",lp_dlugosc+"px");
+    $("#linia9").css("right","0");
+    //$("#linia9").css("margin-left","0");
+    //$("#linia9").css("left",l10_margines+"px");
+    
+    $("#linia10_1").removeClass("odlewej");
+    $("#linia10_1").css("top",l10_1_start+"px");
+    $("#linia10_1").css("margin-left","0");
+    $("#linia10_1").css("left",l10_margines+"px");
+    
+    var l10_2start = parseInt($("#linia10_1").width())+parseInt(l10_margines);
+    var l10_wysokosc = parseInt($(document).height())-parseInt(l10_1_start);
+    //
+    $("#linia10_2").removeClass("gora2");
+    
+    $("#linia10_2").css("top",l10_1_start+"px");
+    $("#linia10_2").css("left",l10_2start+"px");
+    $("#linia10_2").css("margin-left","0");
+    $("#linia10_2").css("height",l10_wysokosc+"px");
+    $('#podstrony2').text(("Body:"+$('body').width()+"px"+" x "+$('body').height()+"px \n"+"document "+$(document).width()+"px"+" x "+$(document).height()+"px"+" \n Window:"+$(window).width()+"px"+" x "+$(window).height()+"px \n"));
+
+    
+    
+    
+    
+    return true;
+}
+
+function rysowanie(){
+     var l10_1_start=($("#k4p").position().top+6).toFixed(0);
+     var l6_1_start=($("#k6l").position().top+6).toFixed(0);
+    var l6_2dlugosc=$(document).height()-l6_1_start;
+     
+    var l1_1=$("#k1l").position().top;
+    var wysokosc=(l1_1+6).toFixed(0);;
+    var l1_dlugosc=parseInt($("#linia1_2").width()).toFixed(0);
+    var l1_start=(($("#k1l").position().left)-350).toFixed(0);
+    
+    $(".kolko").css("display","none");
+    $(".lina").css("display","none");
+    $("#linia1_1").css("height",0).show().animate({height:wysokosc }, 750, function() {
+       $("#linia1_2").css("width",0).show().animate({width:l1_dlugosc},750, function() { 
+            $("#k1l").delay( 0 ).show(100);
+       }) 
+    } );
+    var l2_dlugsc=parseInt($("#linia2").width()).toFixed(0);
+    $("#linia6_2").css("top","");
+    $("#linia6_2").css("bottom","0px");
+    //var l6_2_dlugsc=parseInt($("#linia6_2").height()).toFixed(0);
+    var l6_2_dlugsc=parseInt($(window).height())-parseInt(l6_1_start);
+    var l6_1_dlugsc=parseInt($("#linia6_1").width()).toFixed(0);
+    $("#linia2").width(0).show().delay( 200 ).animate({width:l2_dlugsc}, 1500, function(){ $("#k2l").delay( 50 ).show(100);});
+    $("#linia3").width(0).show().delay( 400 ).animate({width:l2_dlugsc}, 1500, function(){ $("#k3l").delay( 50 ).show(100);});
+    $("#linia4").width(0).show().delay( 600 ).animate({width:l2_dlugsc}, 1500, function(){ $("#k4l").delay( 50 ).show(100);});
+    $("#linia5").width(0).show().delay( 800 ).animate({width:l2_dlugsc}, 1500, function(){ $("#k5l").delay( 50 ).show(100);});
+    $("#linia6_2").height(0).show().delay( 1000 ).animate({height:l6_2_dlugsc}, 750, function(){ 
+     $("#linia6_1").width(0).show().delay( 0 ).animate({width:l6_1_dlugsc}, 750, function() {$("#k6l").delay( 50 ).show(100);
+     $("#linia6_2").css("top",l6_1_start+"px");
+     $("#linia6_2").css("height",l6_2dlugosc+"px");
+     }
+     )});
+     
+     var l7_1_dlugosc=parseInt($("#linia7_1").height()).toFixed(0);
+     var l7_2_dlugosc=parseInt($("#linia7_2").width()).toFixed(0);
+     var l8_dlugosc=parseInt($("#linia8").width()).toFixed(0);
+     var l10_1_dlugosc=parseInt($("#linia10_1").width()).toFixed(0);
+     
+    
+     var l10_2_dlugosc=parseInt($(window).height())-parseInt(l10_1_start);
+//     var l10_2_dlugosc=parseInt($("#linia10_2").height()).toFixed(0);
+     
+    $("#linia7_1").height(0).show().delay( 400 ).animate({height:l7_1_dlugosc}, 750, function(){ 
+            $("#linia7_2").width(0).show().delay( 0 ).animate({width:l7_2_dlugosc}, 750, function() {$("#k1p").delay( 50 ).show(100);})});
+    $("#linia8").width(0).show().delay( 600 ).animate({width:l8_dlugosc}, 1500, function(){ $("#k2p").delay( 50 ).show(100);});
+    $("#linia9").width(0).show().delay( 800 ).animate({width:l8_dlugosc}, 1500, function(){ $("#k3p").delay( 50 ).show(100);});
+    
+   $("#linia10_1").css("left","");
+   var dulogsc10_1 = parseInt(l8_dlugosc)-parseInt(l10_1_dlugosc);
+   $("#linia10_1").css("right",dulogsc10_1+"px");
+
+    $("#linia10_2").css("top","");
+    $("#linia10_2").css("bottom","0px");
+    $("#linia10_2").height(0).show().delay( 1000 ).animate({height:l10_2_dlugosc}, 750, function(){ 
+        
+            
+            $("#linia10_1").width(0).show().delay( 0 ).animate({width:l10_1_dlugosc}, 750, function() {$("#k4p").delay( 50 ).show(100);
+            $("#linia10_2").css("top",l10_1_start+"px");
+            var l10_wysokosc = parseInt($(document).height())-parseInt(l10_1_start);
+            $("#linia10_2").css("height",l10_wysokosc+"px");
+            $("#intro").fadeIn(500);
+            })}); 
+	
+   
+}
+
+$(document).ready(function() {
+wysokoscmarginesow();
+rysowanie();
+
+});
+$(window).resize(function() {
+wysokoscmarginesow();
+});
+
+-->
+</script>
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-16268329-11']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+</head>
+
+<body>
+<div >
+    <div id="linia1_1" class="lina"> </div>
+    <div id="linia1_2" class="lina"> </div>
+    
+     <div id="linia2" class="lina"> </div>
+     <div id="linia3" class="lina"> </div>
+     <div id="linia4" class="lina"> </div>
+     <div id="linia5" class="lina"> </div>
+     
+      <div id="linia6_1" class="lina"> </div>
+      <div id="linia6_2" class="lina gora"> </div>
+      
+      <div id="linia7_1" class="lina "> </div>
+      <div id="linia7_2" class="lina odlewej"> </div>
+      
+      <div id="linia8" class="lina odlewej"> </div>
+     <div id="linia9" class="lina odlewej"> </div>
+     
+      <div id="linia10_1" class="lina odlewej"> </div>
+       <div id="linia10_2" class="lina gora2"> </div>
+    </div>
+
+    
+<div id="content">
+
+    
+    <div id="naglowek">
+        <div id="lewe_kropki">
+            <div style="margin-top: 12px;"></div>
+            <div id="k1l" class="kolko lewe"> </div>
+            <div id="k2l" class="kolko lewe"> </div>
+            <div id="k3l" class="kolko lewe"> </div>
+            <div id="k4l" class="kolko lewe"> </div>
+            <div id="k5l" class="kolko lewe"> </div>
+            <div id="k6l" class="kolko lewe"> </div>
+            </div>
+        <div id="logo"><img src="img/logo.png"/></div>
+        <div id="prawe_kropki">
+            <div style="margin-top: 66px;"></div>
+            <div id="k1p" class="kolko prawe"> </div>
+            <div id="k2p" class="kolko prawe"> </div>
+            <div id="k3p" class="kolko prawe"> </div>
+            <div id="k4p" class="kolko prawe"> </div></div>
+    
+    </div>
+    
+    <div id="tresc">
+        <div id="intro" style="display: none;"> <br /><br />
+			<div id="dane_firmy">Dane firmy: <br>Blindnet Grzegorz Potrząsaj<br>ul Żeromskiego 6<br> 34-300 Żywiec<br> Nip: 5711661425</div>
+		</div>
+		<div style="display: none;" id="podstrony"></div>
+		<div style="display: none;" id="podstrony2"></div>
+    
+    
+    </div>
+
+
+</div>
+
+
+<div id="stopa"></div>
+
+</body>
+</html>
